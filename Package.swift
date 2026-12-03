@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HMSSDK",
-            url: "https://github.com/100mslive/100ms-ios-sdk/releases/download/1.17.4/HMSSDK.xcframework.zip",
-            checksum: "4874412bfa156461650e9c54863635f96708ebf8e90de171f2077ecd94a27937"
+            url: "https://github.com/100mslive/100ms-ios-sdk/releases/download/1.17.5/HMSSDK.xcframework.zip",
+            checksum: "a1d51d4968d2d8635c2beb18223028c8c25f3de057ea906eb7da9c70ec89d159"
         ),
         .binaryTarget(
             name: "HMSWebRTC",
