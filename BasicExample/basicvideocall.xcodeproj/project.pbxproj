@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		6D4F3032E0F68F6C0F664CAA /* Pods_basicvideocall.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 557712BAE53624B7FBE48BA7 /* Pods_basicvideocall.framework */; };
+		3D29139BCC1B86E052E37419 /* HMSSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 3C7AB769B8C84F505EDC69A2 /* HMSSDK */; };
 		9132155226B03E74002694A8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9132155126B03E74002694A8 /* AppDelegate.swift */; };
 		9132155426B03E74002694A8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9132155326B03E74002694A8 /* SceneDelegate.swift */; };
 		9132155626B03E74002694A8 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9132155526B03E74002694A8 /* ViewController.swift */; };
@@ -17,9 +17,6 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		392C184E10F0CE915A32978F /* Pods-basicvideocall.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-basicvideocall.debug.xcconfig"; path = "Target Support Files/Pods-basicvideocall/Pods-basicvideocall.debug.xcconfig"; sourceTree = "<group>"; };
-		557712BAE53624B7FBE48BA7 /* Pods_basicvideocall.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_basicvideocall.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		790132DC1F06D392FF8DDF70 /* Pods-basicvideocall.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-basicvideocall.release.xcconfig"; path = "Target Support Files/Pods-basicvideocall/Pods-basicvideocall.release.xcconfig"; sourceTree = "<group>"; };
 		9132154E26B03E74002694A8 /* basicvideocall.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = basicvideocall.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9132155126B03E74002694A8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		9132155326B03E74002694A8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -35,37 +32,18 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6D4F3032E0F68F6C0F664CAA /* Pods_basicvideocall.framework in Frameworks */,
+				3D29139BCC1B86E052E37419 /* HMSSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		85074B5303D336E2BF8A8CF7 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				392C184E10F0CE915A32978F /* Pods-basicvideocall.debug.xcconfig */,
-				790132DC1F06D392FF8DDF70 /* Pods-basicvideocall.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
-		907C03D165796945A4529863 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				557712BAE53624B7FBE48BA7 /* Pods_basicvideocall.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		9132154526B03E74002694A8 = {
 			isa = PBXGroup;
 			children = (
 				9132155026B03E74002694A8 /* basicvideocall */,
 				9132154F26B03E74002694A8 /* Products */,
-				85074B5303D336E2BF8A8CF7 /* Pods */,
-				907C03D165796945A4529863 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -98,17 +76,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 9132156226B03E76002694A8 /* Build configuration list for PBXNativeTarget "basicvideocall" */;
 			buildPhases = (
-				E01851193A5186822C72D539 /* [CP] Check Pods Manifest.lock */,
 				9132154A26B03E74002694A8 /* Sources */,
 				9132154B26B03E74002694A8 /* Frameworks */,
 				9132154C26B03E74002694A8 /* Resources */,
-				711C2F8717FF2A4DA9810F25 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = basicvideocall;
+			packageProductDependencies = (
+				3C7AB769B8C84F505EDC69A2 /* HMSSDK */,
+			);
 			productName = basicvideocall;
 			productReference = 9132154E26B03E74002694A8 /* basicvideocall.app */;
 			productType = "com.apple.product-type.application";
@@ -136,6 +115,9 @@
 				Base,
 			);
 			mainGroup = 9132154526B03E74002694A8;
+			packageReferences = (
+				6CC924FAC921F3C28DC6BC94 /* XCRemoteSwiftPackageReference "100ms-ios-sdk" */,
+			);
 			productRefGroup = 9132154F26B03E74002694A8 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -157,48 +139,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		711C2F8717FF2A4DA9810F25 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-basicvideocall/Pods-basicvideocall-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-basicvideocall/Pods-basicvideocall-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-basicvideocall/Pods-basicvideocall-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		E01851193A5186822C72D539 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-basicvideocall-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		9132154A26B03E74002694A8 /* Sources */ = {
@@ -351,7 +291,6 @@
 		};
 		9132156326B03E76002694A8 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 392C184E10F0CE915A32978F /* Pods-basicvideocall.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -372,7 +311,6 @@
 		};
 		9132156426B03E76002694A8 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 790132DC1F06D392FF8DDF70 /* Pods-basicvideocall.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -413,6 +351,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6CC924FAC921F3C28DC6BC94 /* XCRemoteSwiftPackageReference "100ms-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/100mslive/100ms-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.17.5;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3C7AB769B8C84F505EDC69A2 /* HMSSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6CC924FAC921F3C28DC6BC94 /* XCRemoteSwiftPackageReference "100ms-ios-sdk" */;
+			productName = HMSSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9132154626B03E74002694A8 /* Project object */;
 }

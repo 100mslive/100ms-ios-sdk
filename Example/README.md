@@ -23,11 +23,10 @@ For the SDK integration guide, checkout the [ReadMe here](https://github.com/100
     static let tokenEndpoint = "https://prod-in.100ms.live/hmsapi/<your-subdomain>/"  # ✅ Valid
     static let tokenEndpoint = "https://prod-in.100ms.live/hmsapi/<your-subdomain>"   # ❌ invalid
     ```
-2. Ensure that [Cocoapods](https://cocoapods.org/) is installed on your Mac.
-3. In the Example folder, run `pod install` to install dependencies of the Example app.
-4. Open the `HMSSDKExample.xcworkspace` file & Build & Run the `HMSSDKExample` target on Simulator.
-5. To run the Example app on your device, you'll need to add your Apple Developer Team in Signing & Capabilites tab of Xcode.
-6. Change the bundle id (live.100ms.videoapp) and app group name (group.live.100ms.videoapp) to something unique when running this example in Xcode. Once done, find the app group name string including quotes ("group.live.100ms.videoapp") in the project and replace it with your new group name (for example "group.company.appname").
+2. Open the `HMSSDKExample.xcodeproj` file. Xcode resolves the Swift Package Manager dependencies of the Example app automatically.
+3. Build & Run the `HMSSDKExample` target on Simulator.
+4. To run the Example app on your device, you'll need to add your Apple Developer Team in Signing & Capabilites tab of Xcode.
+5. Change the bundle id (live.100ms.videoapp) and app group name (group.live.100ms.videoapp) to something unique when running this example in Xcode. Once done, find the app group name string including quotes ("group.live.100ms.videoapp") in the project and replace it with your new group name (for example "group.company.appname").
 
 ## 🚶‍♀️ App User Walkthrough
 

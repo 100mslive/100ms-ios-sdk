@@ -105,4 +105,8 @@ extension ViewController: HMSUpdateListener {
     func onReconnected() {
 
     }
+
+    func onPeerListUpdate(added: [HMSPeer], removed: [HMSPeer]) {
+
+    }
 }
