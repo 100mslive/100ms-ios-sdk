@@ -10,7 +10,9 @@
 		0080302A0344ACA1B313FE8B /* PaginatedPeersListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19120322504BEE80A7587873 /* PaginatedPeersListViewController.swift */; };
 		00A387ADACCB096A23E0DA92 /* Chat.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B2895437663D375598A96BF3 /* Chat.storyboard */; };
 		017E7029C76F22885200CE2F /* PollVoteQuestionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CAE5C9D6C1E0F47950ABB68 /* PollVoteQuestionViewModel.swift */; };
+		0252358AB0E841A83639F7A0 /* Zip in Frameworks */ = {isa = PBXBuildFile; productRef = 36F36B71549516189001429C /* Zip */; };
 		03408B3E08E93BE41B71CB82 /* BrightnessStripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 328D48EF7887F4D7281B6874 /* BrightnessStripView.swift */; };
+		08DC5BEC971B138B2114AD8B /* SwiftyBeaver in Frameworks */ = {isa = PBXBuildFile; productRef = C25B0276BC0F1841F9C3CDAE /* SwiftyBeaver */; };
 		0D0B1DB21E90B8751520F093 /* PeersListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F85FF2F5F5FF73A2ECB4F521 /* PeersListViewController.swift */; };
 		1850C1771556D52C164155B1 /* SwitchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2615BBB7369533D3A66C87F9 /* SwitchView.swift */; };
 		18EB23970E7005E469CB9332 /* NetworkQualityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2FB818469CFE1CF58F4D74C /* NetworkQualityView.swift */; };
@@ -20,10 +22,11 @@
 		21E5529BE3DE7BC9E518445E /* QuestionOptionCreateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6CFC787680F4B22A3C065CA /* QuestionOptionCreateModel.swift */; };
 		2378B3475D39E518E87D9A5E /* PollSummaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D923E8C23C2674367621BBE /* PollSummaryViewModel.swift */; };
 		257821C2CA3AB544D217CE4B /* RTMPSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BB429F987514E9391A9A606 /* RTMPSettingsViewController.swift */; };
+		2610C97E187843ECB9D7FF1A /* HMSBroadcastExtensionSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 25A20FE8C0430BDD57060F4A /* HMSBroadcastExtensionSDK */; };
 		2A75A9381F768B5C58917059 /* HMSUIColorTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1C95DD57118849D106DA4C3 /* HMSUIColorTheme.swift */; };
-		2C6AB55DA3572DB344F0DA53 /* Pods_HMSSDKExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A819C896BF9C18EE83E07FB8 /* Pods_HMSSDKExample.framework */; };
 		2D8D074A3905D00A6D7A5513 /* HLSPlayerOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA2D24CD11F2951B785ED6E /* HLSPlayerOverlayView.swift */; };
 		2D96C14D75916844779B533C /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C55D217A5281D74CF0D8733 /* Images.xcassets */; };
+		3076CA150C17B408E04FD159 /* SwiftyGif in Frameworks */ = {isa = PBXBuildFile; productRef = 7815DF3C33B3CC9A2AB18BAA /* SwiftyGif */; };
 		337F7FBAA6D20DBC80FED748 /* HueStripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CC65B5B5011E4F2B0C3E21 /* HueStripView.swift */; };
 		3ABE4AF78C5B2418166FB18C /* PickerControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36F8F1B4B0A42EC599FB217B /* PickerControlView.swift */; };
 		3ECA49F20BA2E1D64AC74DB6 /* Meeting.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2495B8B93F454B952C45BF13 /* Meeting.storyboard */; };
@@ -32,6 +35,7 @@
 		460020E78BCC4480E04FC85E /* PollVoteQuestionOptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C1AD0D89F94B1394449D22 /* PollVoteQuestionOptionView.swift */; };
 		4613D4732438970BA7626145 /* PollListEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C308F45700BBAB68E7002EB9 /* PollListEntryView.swift */; };
 		463653C5C5439A2874218B7A /* HMSSDKInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8C5DD8303D0F805B3838970 /* HMSSDKInteractor.swift */; };
+		4B22E6FDD49A80F949B5004E /* HMSSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 85F09925890939B87AC9DF30 /* HMSSDK */; };
 		51C10E23B65D21AC2223CD7B /* HLSStatsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14758AB98C8E9AFC61C28016 /* HLSStatsModel.swift */; };
 		52C2668F8B337660F9C6B4D5 /* HMSScreenShare.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 68362B1438D2D0FBB17CAB2E /* HMSScreenShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		532EC6C6063350C5AD4F545D /* SampleHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7971D687E57192C259F2CC3 /* SampleHandler.swift */; };
@@ -51,6 +55,7 @@
 		71EB3E3EDC82AA8204FB1C88 /* VolumeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC78D931E551F95529846171 /* VolumeView.swift */; };
 		74CA0E78100B4424C5F7783B /* GrayscaleVideoPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AD50AC179EFF9B1D9F2DBF4 /* GrayscaleVideoPlugin.swift */; };
 		74F4D0DB44E6BCBEA3A2939C /* HMSDefaultUITheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F5A4F8FBC70ECDA0D0AA29 /* HMSDefaultUITheme.swift */; };
+		75E2A07F6468870C754FE01C /* Eureka in Frameworks */ = {isa = PBXBuildFile; productRef = D6DD45EB2D4004069266B63F /* Eureka */; };
 		791BAAD01C7D7AFD28369CB8 /* PollStateBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4814E857DBC0E1B691B28F56 /* PollStateBadgeView.swift */; };
 		7CF7051C99B75F2ADDD69D9A /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37B67C05B64874439BEBA039 /* Utilities.swift */; };
 		7D18F34DE8B8055D69849D15 /* Settings.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 38D99F9FDDBC3C62ED966FC5 /* Settings.storyboard */; };
@@ -88,14 +93,14 @@
 		C77E3C4A4DCEFA3A57676ECF /* PollCreateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69760BC5B628DE0E7954505 /* PollCreateView.swift */; };
 		D083B124181FBAECFA27D555 /* ColorControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A012D91C5C74FC5A958A9EC2 /* ColorControlsView.swift */; };
 		D12B5DC48BB861D52DDAC972 /* Inter-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FDC2391DFC354E74614A57A4 /* Inter-Bold.ttf */; };
-		D1323C7760ADFDADE778DA97 /* Pods_HMSScreenShare.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5EE8AF52288AD4CB3EC0596A /* Pods_HMSScreenShare.framework */; };
+		D134FBB801C3855A8789FC23 /* HMSNoiseCancellationModels in Frameworks */ = {isa = PBXBuildFile; productRef = 514C011CDC06D4F2B4C09CB2 /* HMSNoiseCancellationModels */; };
 		D805806EC593168F0C445EFF /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069F73498C01E61258326110 /* SettingsViewController.swift */; };
 		DA1A002484D4EFEB07767736 /* Inter-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FF1DC7FCD3EE6826A519FA1F /* Inter-Medium.ttf */; };
 		DA59F8DDEBAC3D282C8C5161 /* PollOptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1422CF5DD5D7C89B3FB8CFD /* PollOptionView.swift */; };
 		E3349CFEC4C4C8AFAD91949C /* 100ms.gif in Resources */ = {isa = PBXBuildFile; fileRef = 7CAB1DF8205222B505502F72 /* 100ms.gif */; };
 		E47F5A584542C4DE9F8FAE3F /* MeetingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79A705E0C88AD22596918644 /* MeetingViewController.swift */; };
+		E83A2D885C705E4F9886E4C3 /* HMSHLSPlayerSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 069E11A504DD78A1D44BAC39 /* HMSHLSPlayerSDK */; };
 		E853B5F12AE305C87555FC41 /* PollVoteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B31DD660889F54117D22B96D /* PollVoteViewModel.swift */; };
-		EEBE69FFFDEF72D7ED570E6A /* FirebaseInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B498A9276B63C433E7CD712 /* FirebaseInteractor.swift */; };
 		F08DAF61CECD7239C5F4D7B3 /* TicTacToeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A7660ACCD4FF514FF8DE16C /* TicTacToeView.swift */; };
 		F40F11E4B9750804099143FC /* Inter-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 804968A0D74FEAD5A6D8EE59 /* Inter-Thin.ttf */; };
 		F4ABB8802D98D215DD79A389 /* PollCreateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4779EBAF99E41D81F27DDBDA /* PollCreateViewModel.swift */; };
@@ -142,7 +147,6 @@
 		069F73498C01E61258326110 /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
 		075FC4EA47BA9C3584C0CB25 /* HMSScreenShare-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "HMSScreenShare-Bridging-Header.h"; sourceTree = "<group>"; };
 		0B285E765925E66FC4EF748F /* QuestionCreateModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCreateModel.swift; sourceTree = "<group>"; };
-		0FDB7443EE6E2D1D9E497BE6 /* Pods-HMSScreenShare.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HMSScreenShare.release.xcconfig"; path = "Target Support Files/Pods-HMSScreenShare/Pods-HMSScreenShare.release.xcconfig"; sourceTree = "<group>"; };
 		11D9F6329BC4FF18B33167D3 /* RoomStateViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomStateViewController.swift; sourceTree = "<group>"; };
 		14758AB98C8E9AFC61C28016 /* HLSStatsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HLSStatsModel.swift; sourceTree = "<group>"; };
 		17A56661D43E37A0A7389D0B /* PollVoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PollVoteView.swift; sourceTree = "<group>"; };
@@ -165,7 +169,6 @@
 		37B67C05B64874439BEBA039 /* Utilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
 		39370BD742B1814FC99AD307 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		3B299FC9D64B61727ED64DE5 /* PickerField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickerField.swift; sourceTree = "<group>"; };
-		3B498A9276B63C433E7CD712 /* FirebaseInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseInteractor.swift; sourceTree = "<group>"; };
 		4264DF62FE37D026AA32F6A5 /* HLSStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HLSStatsView.swift; sourceTree = "<group>"; };
 		45F48E89F81EAB06B409884A /* ChatViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewController.swift; sourceTree = "<group>"; };
 		4779EBAF99E41D81F27DDBDA /* PollCreateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PollCreateViewModel.swift; sourceTree = "<group>"; };
@@ -175,10 +178,8 @@
 		50DCD61FF6645A19ACA8BFCC /* ChangeAllRoleViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChangeAllRoleViewController.swift; sourceTree = "<group>"; };
 		52F5A4F8FBC70ECDA0D0AA29 /* HMSDefaultUITheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HMSDefaultUITheme.swift; sourceTree = "<group>"; };
 		5A7660ACCD4FF514FF8DE16C /* TicTacToeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToeView.swift; sourceTree = "<group>"; };
-		5BBC26AC8F6BF029A2E7CBFA /* Pods-HMSSDKExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HMSSDKExample.debug.xcconfig"; path = "Target Support Files/Pods-HMSSDKExample/Pods-HMSSDKExample.debug.xcconfig"; sourceTree = "<group>"; };
 		5D923E8C23C2674367621BBE /* PollSummaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PollSummaryViewModel.swift; sourceTree = "<group>"; };
 		5DEE66AA5E315C02F0B64CA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		5EE8AF52288AD4CB3EC0596A /* Pods_HMSScreenShare.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_HMSScreenShare.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		666ECFED105EB311F5B51F88 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		67CC65B5B5011E4F2B0C3E21 /* HueStripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HueStripView.swift; sourceTree = "<group>"; };
 		68362B1438D2D0FBB17CAB2E /* HMSScreenShare.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = HMSScreenShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -191,13 +192,11 @@
 		78E3BEFBBBA8DA793EE450D1 /* RolePreviewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RolePreviewViewController.swift; sourceTree = "<group>"; };
 		79A705E0C88AD22596918644 /* MeetingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingViewController.swift; sourceTree = "<group>"; };
 		7AC71C13D74EB16560B21CD1 /* PollTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PollTextField.swift; sourceTree = "<group>"; };
-		7B198E30A409DBD21D1D4272 /* Pods-HMSScreenShare.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HMSScreenShare.debug.xcconfig"; path = "Target Support Files/Pods-HMSScreenShare/Pods-HMSScreenShare.debug.xcconfig"; sourceTree = "<group>"; };
 		7C55D217A5281D74CF0D8733 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		7CAB1DF8205222B505502F72 /* 100ms.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = 100ms.gif; sourceTree = "<group>"; };
 		7D2DC1AF3A52B03FC99259BD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		804968A0D74FEAD5A6D8EE59 /* Inter-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Thin.ttf"; sourceTree = "<group>"; };
 		80AC8C642C5B2CF3C0D6F226 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Settings.strings; sourceTree = "<group>"; };
-		829AD6F5429EBD39E37F4EFB /* Pods-HMSSDKExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HMSSDKExample.release.xcconfig"; path = "Target Support Files/Pods-HMSSDKExample/Pods-HMSSDKExample.release.xcconfig"; sourceTree = "<group>"; };
 		8365F6D5F5C64702E621E3B5 /* HMSScreenShare.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HMSScreenShare.entitlements; sourceTree = "<group>"; };
 		839C01F696AC9DBDEFBF7F45 /* ChatTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatTableViewCell.swift; sourceTree = "<group>"; };
 		83D08B0A91C3679D8617E15E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Settings.storyboard; sourceTree = "<group>"; };
@@ -219,7 +218,6 @@
 		A2FB818469CFE1CF58F4D74C /* NetworkQualityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkQualityView.swift; sourceTree = "<group>"; };
 		A4C1AD0D89F94B1394449D22 /* PollVoteQuestionOptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PollVoteQuestionOptionView.swift; sourceTree = "<group>"; };
 		A6648C829F23C02F859C5FCE /* Inter-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Black.ttf"; sourceTree = "<group>"; };
-		A819C896BF9C18EE83E07FB8 /* Pods_HMSSDKExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_HMSSDKExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A828399BE66D9DF332EC3F57 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Login.storyboard; sourceTree = "<group>"; };
 		A9F3569B4464FEB16C5D0514 /* Inter-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-ExtraBold.ttf"; sourceTree = "<group>"; };
 		B2A110E367BBA705B4747A9A /* ImagePreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePreviewView.swift; sourceTree = "<group>"; };
@@ -256,12 +254,26 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		2BEC4C9D1C3DB9541A81E8CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B22E6FDD49A80F949B5004E /* HMSSDK in Frameworks */,
+				E83A2D885C705E4F9886E4C3 /* HMSHLSPlayerSDK in Frameworks */,
+				D134FBB801C3855A8789FC23 /* HMSNoiseCancellationModels in Frameworks */,
+				08DC5BEC971B138B2114AD8B /* SwiftyBeaver in Frameworks */,
+				0252358AB0E841A83639F7A0 /* Zip in Frameworks */,
+				75E2A07F6468870C754FE01C /* Eureka in Frameworks */,
+				3076CA150C17B408E04FD159 /* SwiftyGif in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		7C05F0E026AC5542CB811D99 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				92EC1B7EF75B1E0DDF6C1B1D /* ReplayKit.framework in Frameworks */,
-				D1323C7760ADFDADE778DA97 /* Pods_HMSScreenShare.framework in Frameworks */,
+				2610C97E187843ECB9D7FF1A /* HMSBroadcastExtensionSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -273,14 +285,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E775C7D98DA8A1553A092371 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				2C6AB55DA3572DB344F0DA53 /* Pods_HMSSDKExample.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -288,8 +292,6 @@
 			isa = PBXGroup;
 			children = (
 				D86D7C783AA51C039047367E /* ReplayKit.framework */,
-				A819C896BF9C18EE83E07FB8 /* Pods_HMSSDKExample.framework */,
-				5EE8AF52288AD4CB3EC0596A /* Pods_HMSScreenShare.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -383,7 +385,6 @@
 				8C56EB81A3D94A56DE07829F /* HMSSDKExample */,
 				04B636A8F527D724395CEA56 /* Frameworks */,
 				92574F9EBE52FFB9B7440823 /* Products */,
-				D0FE0131DAE3981BCB9E8616 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -509,18 +510,6 @@
 			path = PiP;
 			sourceTree = "<group>";
 		};
-		D0FE0131DAE3981BCB9E8616 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				5BBC26AC8F6BF029A2E7CBFA /* Pods-HMSSDKExample.debug.xcconfig */,
-				829AD6F5429EBD39E37F4EFB /* Pods-HMSSDKExample.release.xcconfig */,
-				7B198E30A409DBD21D1D4272 /* Pods-HMSScreenShare.debug.xcconfig */,
-				0FDB7443EE6E2D1D9E497BE6 /* Pods-HMSScreenShare.release.xcconfig */,
-			);
-			name = Pods;
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		DC8901C85A0AA75655669B00 /* HMSScreenShareSetupUI */ = {
 			isa = PBXGroup;
 			children = (
@@ -560,7 +549,6 @@
 				7CAB1DF8205222B505502F72 /* 100ms.gif */,
 				D438E8CB4B2FCCD81A3E3AD5 /* AppDelegate.swift */,
 				39370BD742B1814FC99AD307 /* Constants.swift */,
-				3B498A9276B63C433E7CD712 /* FirebaseInteractor.swift */,
 				B3A664C02BE7AB2B547F0345 /* HMSSDKExample.entitlements */,
 				7C55D217A5281D74CF0D8733 /* Images.xcassets */,
 				953F3E54B734295797B523DC /* Info.plist */,
@@ -631,12 +619,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 50E5BCF9AC71D999A04D6C82 /* Build configuration list for PBXNativeTarget "HMSSDKExample" */;
 			buildPhases = (
-				402DA9550B84413676080CEA /* [CP] Check Pods Manifest.lock */,
 				E718EE2B864DF36B9EC96F17 /* Sources */,
 				494D8C70E3A113C51CEB1739 /* Resources */,
+				2BEC4C9D1C3DB9541A81E8CD /* Frameworks */,
 				BB5C006D13AE609E91D7310A /* Embed App Extensions */,
-				E775C7D98DA8A1553A092371 /* Frameworks */,
-				1DE8037F6CAF27EFA5836A1D /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -645,6 +631,15 @@
 				C7D6311A50DFC0222700A7B1 /* PBXTargetDependency */,
 			);
 			name = HMSSDKExample;
+			packageProductDependencies = (
+				85F09925890939B87AC9DF30 /* HMSSDK */,
+				069E11A504DD78A1D44BAC39 /* HMSHLSPlayerSDK */,
+				514C011CDC06D4F2B4C09CB2 /* HMSNoiseCancellationModels */,
+				C25B0276BC0F1841F9C3CDAE /* SwiftyBeaver */,
+				36F36B71549516189001429C /* Zip */,
+				D6DD45EB2D4004069266B63F /* Eureka */,
+				7815DF3C33B3CC9A2AB18BAA /* SwiftyGif */,
+			);
 			productName = HMSSDKExample;
 			productReference = 73D3BE80BEB8EB0BB860F1FD /* HMSSDKExample.app */;
 			productType = "com.apple.product-type.application";
@@ -653,7 +648,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = FD5AF66CF5C0A042F211BCD3 /* Build configuration list for PBXNativeTarget "HMSScreenShare" */;
 			buildPhases = (
-				2E6CD619373DABB6E8BF3B9E /* [CP] Check Pods Manifest.lock */,
 				AB611BE5E6C1A7BF4C7C1541 /* Sources */,
 				7C05F0E026AC5542CB811D99 /* Frameworks */,
 			);
@@ -662,6 +656,9 @@
 			dependencies = (
 			);
 			name = HMSScreenShare;
+			packageProductDependencies = (
+				25A20FE8C0430BDD57060F4A /* HMSBroadcastExtensionSDK */,
+			);
 			productName = HMSScreenShare;
 			productReference = 68362B1438D2D0FBB17CAB2E /* HMSScreenShare.appex */;
 			productType = "com.apple.product-type.app-extension";
@@ -697,7 +694,16 @@
 				en,
 			);
 			mainGroup = 470C8CC42E37E5924EF7A404;
-			productRefGroup = 92574F9EBE52FFB9B7440823 /* Products */;
+			packageReferences = (
+				EC5FA9749FA51DE5D641C1EB /* XCRemoteSwiftPackageReference "Eureka" */,
+				859E106E2DD50C222FAA5CFD /* XCRemoteSwiftPackageReference "100ms-ios-broadcast-sdk" */,
+				61ED4726357469C5CEE1E8AF /* XCRemoteSwiftPackageReference "100ms-ios-hls-sdk" */,
+				D25924872615192E16B7034E /* XCRemoteSwiftPackageReference "100ms-noise-cancellation-models-ios" */,
+				4710866071AC313F51EB4075 /* XCRemoteSwiftPackageReference "100ms-ios-sdk" */,
+				20C934F9CE249DD2225A57E2 /* XCRemoteSwiftPackageReference "SwiftyBeaver" */,
+				C89F05BD83C13BFAE82869E6 /* XCRemoteSwiftPackageReference "SwiftyGif" */,
+				50B6AAA3444FC695FCB43D0C /* XCRemoteSwiftPackageReference "Zip" */,
+			);
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -735,70 +741,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		1DE8037F6CAF27EFA5836A1D /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-HMSSDKExample/Pods-HMSSDKExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-HMSSDKExample/Pods-HMSSDKExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-HMSSDKExample/Pods-HMSSDKExample-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		2E6CD619373DABB6E8BF3B9E /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-HMSScreenShare-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		402DA9550B84413676080CEA /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-HMSSDKExample-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		AB611BE5E6C1A7BF4C7C1541 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -827,7 +769,6 @@
 				19AA22554F7943D8E74741B6 /* ChatViewController.swift in Sources */,
 				D083B124181FBAECFA27D555 /* ColorControlsView.swift in Sources */,
 				BDAC920D0C308AB7E5E189A6 /* Constants.swift in Sources */,
-				EEBE69FFFDEF72D7ED570E6A /* FirebaseInteractor.swift in Sources */,
 				74CA0E78100B4424C5F7783B /* GrayscaleVideoPlugin.swift in Sources */,
 				2D8D074A3905D00A6D7A5513 /* HLSPlayerOverlayView.swift in Sources */,
 				9B018DA428482158080F289B /* HLSSettingsViewController.swift in Sources */,
@@ -1050,7 +991,6 @@
 		};
 		66917588E8CA557C465B6556 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0FDB7443EE6E2D1D9E497BE6 /* Pods-HMSScreenShare.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = HMSScreenShare/HMSScreenShareRelease.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
@@ -1080,7 +1020,6 @@
 		};
 		72FB4D48FB66190D7924E386 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 829AD6F5429EBD39E37F4EFB /* Pods-HMSSDKExample.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = HMSSDKExample/SupportingFiles/HMSSDKExample.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
@@ -1103,7 +1042,6 @@
 		};
 		81C3032F613CEB15C57B094A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7B198E30A409DBD21D1D4272 /* Pods-HMSScreenShare.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = HMSScreenShare/HMSScreenShareRelease.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
@@ -1133,7 +1071,6 @@
 		};
 		832411D19918B12AD465AED8 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5BBC26AC8F6BF029A2E7CBFA /* Pods-HMSSDKExample.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = HMSSDKExample/SupportingFiles/HMSSDKExample.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
@@ -1194,10 +1131,7 @@
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1 $(inherited)";
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNDECLARED_SELECTOR = YES;
@@ -1281,6 +1215,116 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		20C934F9CE249DD2225A57E2 /* XCRemoteSwiftPackageReference "SwiftyBeaver" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyBeaver/SwiftyBeaver";
+			requirement = {
+				kind = exactVersion;
+				version = 1.9.5;
+			};
+		};
+		4710866071AC313F51EB4075 /* XCRemoteSwiftPackageReference "100ms-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/100mslive/100ms-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 1.17.5;
+			};
+		};
+		50B6AAA3444FC695FCB43D0C /* XCRemoteSwiftPackageReference "Zip" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/marmelroy/Zip";
+			requirement = {
+				kind = exactVersion;
+				version = 2.1.2;
+			};
+		};
+		61ED4726357469C5CEE1E8AF /* XCRemoteSwiftPackageReference "100ms-ios-hls-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/100mslive/100ms-ios-hls-sdk";
+			requirement = {
+				kind = revision;
+				revision = cae686c96a116ccbd2181913afca299913fae263;
+			};
+		};
+		859E106E2DD50C222FAA5CFD /* XCRemoteSwiftPackageReference "100ms-ios-broadcast-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/100mslive/100ms-ios-broadcast-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		C89F05BD83C13BFAE82869E6 /* XCRemoteSwiftPackageReference "SwiftyGif" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kirualex/SwiftyGif";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.4.4;
+			};
+		};
+		D25924872615192E16B7034E /* XCRemoteSwiftPackageReference "100ms-noise-cancellation-models-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/100mslive/100ms-noise-cancellation-models-ios";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		EC5FA9749FA51DE5D641C1EB /* XCRemoteSwiftPackageReference "Eureka" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/xmartlabs/Eureka";
+			requirement = {
+				kind = exactVersion;
+				version = 5.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		069E11A504DD78A1D44BAC39 /* HMSHLSPlayerSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 61ED4726357469C5CEE1E8AF /* XCRemoteSwiftPackageReference "100ms-ios-hls-sdk" */;
+			productName = HMSHLSPlayerSDK;
+		};
+		25A20FE8C0430BDD57060F4A /* HMSBroadcastExtensionSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 859E106E2DD50C222FAA5CFD /* XCRemoteSwiftPackageReference "100ms-ios-broadcast-sdk" */;
+			productName = HMSBroadcastExtensionSDK;
+		};
+		36F36B71549516189001429C /* Zip */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 50B6AAA3444FC695FCB43D0C /* XCRemoteSwiftPackageReference "Zip" */;
+			productName = Zip;
+		};
+		514C011CDC06D4F2B4C09CB2 /* HMSNoiseCancellationModels */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D25924872615192E16B7034E /* XCRemoteSwiftPackageReference "100ms-noise-cancellation-models-ios" */;
+			productName = HMSNoiseCancellationModels;
+		};
+		7815DF3C33B3CC9A2AB18BAA /* SwiftyGif */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C89F05BD83C13BFAE82869E6 /* XCRemoteSwiftPackageReference "SwiftyGif" */;
+			productName = SwiftyGif;
+		};
+		85F09925890939B87AC9DF30 /* HMSSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4710866071AC313F51EB4075 /* XCRemoteSwiftPackageReference "100ms-ios-sdk" */;
+			productName = HMSSDK;
+		};
+		C25B0276BC0F1841F9C3CDAE /* SwiftyBeaver */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 20C934F9CE249DD2225A57E2 /* XCRemoteSwiftPackageReference "SwiftyBeaver" */;
+			productName = SwiftyBeaver;
+		};
+		D6DD45EB2D4004069266B63F /* Eureka */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC5FA9749FA51DE5D641C1EB /* XCRemoteSwiftPackageReference "Eureka" */;
+			productName = Eureka;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FF6075173E51A3FF9EF4AEE5 /* Project object */;
 }

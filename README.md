@@ -4,9 +4,9 @@
 <img src="https://github.com/100mslive/100ms-ios-sdk/blob/main/100ms.svg" title="100ms logo" float=center height=256>
 </a>
 
-[![Cocoapods](https://img.shields.io/cocoapods/v/HMSSDK)](https://www.100ms.live/)
+[![Release](https://img.shields.io/github/v/release/100mslive/100ms-ios-sdk)](https://github.com/100mslive/100ms-ios-sdk/releases)
 [![iOS](https://img.shields.io/badge/iOS-10.0%2B-yellow)](https://www.100ms.live/)
-[![License](https://img.shields.io/cocoapods/l/HMSSDK.svg?style=flat)](https://www.100ms.live/)
+[![License](https://img.shields.io/github/license/100mslive/100ms-ios-sdk)](https://www.100ms.live/)
 [![Documentation](https://img.shields.io/badge/Read-Documentation-blue)](https://docs.100ms.live/ios/v2/foundation/Basics)
 [![Discord](https://img.shields.io/discord/843749923060711464?label=Join%20on%20Discord)](https://100ms.live/discord)
 [![TestFlight](https://img.shields.io/badge/Download%20via-TestFlight-blue)](https://testflight.apple.com/join/dhUSE7N8)
@@ -44,21 +44,12 @@ Here you will find everything you need to build experiences with video using 100
 
   3. Complete the steps in [Auth Token Quick Start Guide](https://docs.100ms.live/ios/v2/guides/token)
   
-  4. Get the HMSSDK via [Cocoapods](https://cocoapods.org/). Add the `pod 'HMSSDK'` to your Podfile as follows:
-  ```ruby
-  # Podfile
-  
-  platform :ios, '12.0'
-
-  target 'MyAwesomeApp' do
-    use_frameworks!
-    pod 'HMSSDK'
-  end
+  4. Get the HMSSDK via [Swift Package Manager](https://www.100ms.live/docs/ios/v2/features/integration#swift-package-manager). In Xcode, choose File > Add Package Dependencies… and use https://github.com/100mslive/100ms-ios-sdk.git as the package source, or add it to your `Package.swift`:
+  ```swift
+  dependencies: [
+      .package(url: "https://github.com/100mslive/100ms-ios-sdk.git", from: "1.17.0")
+  ]
   ```
-
-  then run `pod install --repo-update`
-
-  You can also use [Swift Package Manager](https://www.100ms.live/docs/ios/v2/features/integration#swift-package-manager) (use https://github.com/100mslive/100ms-ios-sdk.git as the package source)
   
   Follow the [iOS Quick Start Guide as mentioned here](https://docs.100ms.live/ios/v2/guides/quickstart).
   
