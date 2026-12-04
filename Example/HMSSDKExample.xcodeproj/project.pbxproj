@@ -1230,7 +1230,7 @@
 			repositoryURL = "https://github.com/100mslive/100ms-ios-sdk";
 			requirement = {
 				kind = exactVersion;
-				version = 1.17.5;
+				version = 1.17.6;
 			};
 		};
 		50B6AAA3444FC695FCB43D0C /* XCRemoteSwiftPackageReference "Zip" */ = {
